@@ -1,0 +1,23 @@
+hack/router-resync-test.md
+  s_f462faa86f629b::t_4fc4f7ba8ab6e0 6,106-109,218-222
+hack/router-resync-test.py
+  s_f462faa86f629b::t_10c8d60ddfb01b 6,317-325,539-563,569-581,662-664,689,695-706,742,820-821,923
+hack/test_router_resync.py
+  s_f462faa86f629b::t_c7d7158c64e7a9 173-183,537-580,746-754
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "86e940d753f8ab90f91f6b68a2f222f046b4fdf7",
+  "prompts": {},
+  "sessions": {
+    "s_f462faa86f629b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c1cf-4607-79b0-8600-6be7cd547be9",
+        "model": "unknown"
+      },
+      "human_author": "Brett Tofel <btofel@redhat.com>"
+    }
+  }
+}
