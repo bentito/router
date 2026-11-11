@@ -1,0 +1,37 @@
+hack/resync-agent/Containerfile
+  s_f462faa86f629b::t_0f7e6eabe6b0b1 1-3
+hack/resync-agent/main.go
+  s_f462faa86f629b::t_38a541b6fb9f2f 1-231
+hack/resync-agent/main_test.go
+  s_f462faa86f629b::t_b66bc812ebb236 1-94
+hack/router-resync-controller.Containerfile
+  s_f462faa86f629b::t_e3ce584efe4a4f 1-3
+hack/router-resync-job.py
+  s_f462faa86f629b::t_6e039fbccb3c34 1-61
+hack/router-resync-server.py
+  s_f462faa86f629b::t_ae0c001474b53d 1-122
+hack/router-resync-test.md
+  s_f462faa86f629b::t_00df7bdd5e510a 6,301-340
+hack/router-resync-test.py
+  s_f462faa86f629b::t_ba1f1662ab6623 24,63,183-185,209-212,444-446,468-499,542-545,602-616,664-666,817-821,836-849,889-891,1309,1344
+hack/test_router_resync.py
+  s_f462faa86f629b::t_4fc7ccff209293 36-44,483-534
+hack/test_router_resync_server.py
+  s_f462faa86f629b::t_32a28cdd444b64 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "74a3c048b7555322101ee35b3ad1de7b9bbc0727",
+  "prompts": {},
+  "sessions": {
+    "s_f462faa86f629b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c1cf-4607-79b0-8600-6be7cd547be9",
+        "model": "unknown"
+      },
+      "human_author": "Brett Tofel <btofel@redhat.com>"
+    }
+  }
+}
